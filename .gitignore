@@ -112,3 +112,9 @@ InitTestScene*.unity*
 
 # Auto-generated cache in Assets folder
 /[Aa]ssets/[Ss]ceneDependencyCache*
+
+# Arquivos temporarios de recuperacao do projeto
+/Assets/_Recovery/
+/Assets/_Recovery.meta
+/Assets/RecoveryTest/
+/Assets/RecoveryTest.meta
